@@ -23,8 +23,6 @@ On a time interval $I$, define $x_1(t)=\theta(t)$, $x_2(t)=\dot\theta(t)$ and $u
 \end{aligned}
 ```
 
-Why keep both coordinates? Two fingers at the same angle may be moving in opposite directions. The angle alone would give the same prediction problem two different answers, even with the same applied torque.
-
 ## 1.2. What is F?
 
 Let $X=\mathbb R^2$ and $U=\mathbb R$. Our state trajectory and input are functions
