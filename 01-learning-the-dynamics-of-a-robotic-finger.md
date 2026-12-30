@@ -42,7 +42,7 @@ x_2(t)\\[3pt]
 \end{pmatrix}.
 ```
 
-The right side uses only the values of $x$ and $u$ at the chosen instant. We can evaluate the same expression at **any** state $\xi=(\xi_1,\xi_2)^\top$ and torque $v$, before choosing a trajectory. This defines the function
+For $\xi=(\xi_1,\xi_2)^\top\in X$ and $v\in U$, define
 
 ```math
 \boxed{
@@ -54,7 +54,19 @@ F(\xi,v)=
 \end{pmatrix}.}
 ```
 
-Substitution of $\xi=x(t)$ and $v=u(t)$ recovers exactly the column above. Therefore
+Substituting $\xi=x(t)$ and $v=u(t)$ gives
+
+```math
+F(x(t),u(t))
+=F\left(\begin{pmatrix}x_1(t)\\x_2(t)\end{pmatrix},u(t)\right)
+=\begin{pmatrix}
+x_2(t)\\[3pt]
+\dfrac{u(t)-b x_2(t)}{J}
+\end{pmatrix}
+=\dot x(t).
+```
+
+Thus
 
 ```math
 \boxed{\dot x(t)=F(x(t),u(t)).}
