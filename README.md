@@ -1,2 +1,2 @@
-# embodied-ai-notes
+# Embodied AI Notes
 Lessons of Embodied AI
